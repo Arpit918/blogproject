@@ -1,0 +1,20 @@
+# Django/Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+
+# Env
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Migrations (optional)
+*/migrations/__pycache__/
+*/migrations/*.py[cod]
